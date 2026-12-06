@@ -1,19 +1,27 @@
-# Zapret
+# Zapret Aegis
 
-Панель управления Zapret + канал автообновления.
+Панель управления Zapret (обход DPI для Discord и YouTube) + канал автообновления.
 
 ## Скачать
 
-https://github.com/trofimchevv/zapret-aegis/releases/latest/download/Zapret-Setup.exe
+https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe
+
+Установщик запускается вручную один раз. Если Windows покажет SmartScreen:
+«Подробнее» → «Выполнить всё равно». Дальше панель обновляется сама.
 
 ## Автообновление
 
-Панель при запуске читает манифест:
+Панель при запуске и раз в 6 часов читает манифест:
 
-https://github.com/trofimchevv/zapret-aegis/releases/latest/download/update.json
+https://github.com/trofimchevv/zapret/releases/latest/download/update.json
 
 Если версия в манифесте новее установленной, обновление скачивается,
-проверяется по SHA-256 и ставится тихо. Ручная кнопка обновления — в шапке панели.
+проверяется по SHA-256 и ставится тихо в папку установки (в корень
+приложения, не в engine). Кнопка обновления в шапке появляется только
+когда новая версия действительно есть.
+
+Если проверка не удалась (сеть ещё не готова после включения ПК),
+панель повторит её через 15 минут, а не через 6 часов.
 
 ## Выпуск новой версии
 
