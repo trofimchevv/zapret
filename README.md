@@ -1,6 +1,6 @@
 # Zapret
 
-Панель управления Zapret (обход DPI для Discord и YouTube) + канал автообновления.
+Панель управления Zapret (обход DPI для Discord и YouTube)
 
 ## Скачать
 
