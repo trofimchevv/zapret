@@ -1,6 +1,7 @@
 # Zapret
 
 Панель управления Zapret (обход DPI для Discord и YouTube)
+
 Поддержа 11 и 10 WINDOWS
 ## Скачать
 
