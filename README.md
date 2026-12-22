@@ -1,6 +1,6 @@
 # Zapret V2 — обход DPI для Windows 10 и Windows 11
 
-**Zapret V2** (автор: [trofimchevv](https://github.com/trofimchevv)) — панель управления обходом DPI (Deep Packet Inspection) для Windows 10 и Windows 11. Помогает, когда Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, Facebook, WhatsApp или TikTok не открываются, тормозят или работают частично на российских провайдерах. Базовый обход DPI бесплатный; расширенные функции открываются по коду активации (коды в основном платные, друзьям автор выдаёт их бесплатно).
+**Zapret V2** (автор: [trofimchevv](https://github.com/trofimchevv)) — панель управления обходом DPI (Deep Packet Inspection) для Windows 10 и Windows 11. Помогает, когда Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, Facebook, WhatsApp или TikTok не открываются, тормозят или работают частично на российских провайдерах. Базовый обход DPI бесплатный; расширенные функции открываются по коду активации (коды в основном платные).
 
 [![Скачать Zapret-Setup.exe](https://img.shields.io/badge/Скачать-Zapret--Setup.exe-2ea44f?style=for-the-badge&logo=windows)](https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe)
 [![Последний релиз](https://img.shields.io/github/v/release/trofimchevv/zapret?style=for-the-badge&label=Версия)](https://github.com/trofimchevv/zapret/releases/latest)
@@ -21,7 +21,6 @@
 - **Обход DPI одной кнопкой** — включение и выключение обхода, выбор стратегии (general / ALT / SIMPLE FAKE и другие), перезапуск службы.
 - **Проверка соединения** — Discord, YouTube, Google, Discord Media, Keepalive: пинг, доступность сайтов, диагностика сети.
 - **Разблокировка сервисов по отдельности** — Instagram, Facebook, WhatsApp, TikTok, **Spotify**, **ChatGPT**, **Telegram** (включая `t.me`, веб-версию и клиент на ПК).
-- **Свой сервер (туннель xray)** — добавление собственных VLESS / VMess / Trojan / Shadowsocks / Hysteria / JSON-конфигов, списков серверов из панели, выбор основного сервера, выбор сервисов, которые идут через туннель.
 - **Telegram через туннель** — маршрутизация доменов Telegram, клиента на ПК и подсетей дата-центров через собственный сервер.
 - **Spotify в Discord** — список серверов и Spotify в Discord, блокировка рекламы и трекеров Spotify.
 - **Roblox** — отдельный обход DPI для Roblox и его CDN (модели, скины, картинки), чтобы Roblox не зависал на загрузке.
@@ -34,15 +33,16 @@
 
 ## Бесплатно и премиум-функции
 
-Базовые возможности Zapret V2 доступны всем и бесплатно: обход DPI одной кнопкой, выбор стратегии, проверка соединения, Roblox, DNS-менеджер, редактор hosts, диагностика, автообновление и принудительное обновление.
+Базовые возможности Zapret V2 доступны всем и бесплатно: обход DPI одной кнопкой, выбор стратегии, проверка соединения, Roblox, редактор hosts, диагностика, автообновление и принудительное обновление.
 
-Расширенные функции открываются по коду активации в секретной панели (значок замка внизу справа). **Коды в основном платные; друзьям автор выдаёт их бесплатно.**
+Расширенные функции **Premium** открываются по коду активации: при первом использовании Premium-функции панель попросит пароль или код. **Коды в основном платные.**
 
 Премиум-функции (по коду):
-- **Свой сервер (xray-туннель)** — VLESS / VMess / Trojan / Shadowsocks / Hysteria, подписки, JSON-конфиги и серверы из панели.
+- **Свой сервер (xray-туннель)** — VLESS / VMess / Trojan / Shadowsocks / Hysteria, подписки, JSON-конфиги и серверы из панели (окно «СЕРВЕР»).
 - **Telegram через туннель** — домены, клиент на ПК и подсети дата-центров.
-- **Spotify-функции** — «Spotify в Discord» и блокировка рекламы/трекеров Spotify в приложении.
-- **Сервисы через секретную панель** — Instagram, Facebook, WhatsApp, TikTok, ChatGPT, Telegram и другие.
+- **Spotify-функции** — «Spotify в Discord» и блокировка рекламы/трекеров Spotify в приложении (окно «СЕРВЕР»).
+- **Сервисы** — Instagram, Facebook, WhatsApp, TikTok, ChatGPT, Telegram (блок «Разблокировка» в окне «СЕРВЕР»).
+- **DNS, режим приложений и менеджер сайтов** — выбор DNS-сервера, обход только для выбранных программ, свой список сайтов (окно «СЕРВИС»).
 - **Приоритетная поддержка и обновления**, доступ к серверам из панели.
 
 Связь по коду активации и оплате — Telegram [@trofimchevv](https://t.me/trofimchevv).
@@ -70,23 +70,23 @@
 Zapret V2 добавляет CDN Roblox в обход DPI отдельным списком и исключает Roblox из QUIC-фейка, чтобы HTTP/3 не ломал загрузку ассетов. Проверьте DNS в панели: подойдут Quad9, ControlD или DNS.SB.
 
 **Telegram не открывается, не работают ссылки t.me или веб-версия?**
-Включите сервис **Telegram** в секретной панели и добавьте свой сервер в разделе «Свой сервер» — домены Telegram, клиент и подсети пойдут через туннель.
+Включите сервис **Telegram** в окне «СЕРВЕР» (блок «Разблокировка») и добавьте свой сервер там же — домены Telegram, клиент и подсети пойдут через туннель.
 
 **Spotify: реклама и карточка «Listening to Spotify» в Discord**
-В секретной панели есть кнопки «Spotify в Discord» и «Реклама Spotify: блок». Для карточки в Discord включите демонстрацию активности в Discord и активность прослушивания в Spotify.
+В окне «СЕРВЕР» есть кнопки «Spotify в Discord» и «Реклама Spotify: блок». Для карточки в Discord включите демонстрацию активности в Discord и активность прослушивания в Spotify.
 
 **Почему при обновлении больше не появляется ярлык Zapret?**
 Новые версии не создают ярлыки и не закрепляют панель задач при обновлении. Если ярлык нужен — отметьте галочку «Создать ярлык Zapret на рабочем столе» в окне обновления.
 
 **Что бесплатно, а что платно? Почему коды платные?**
-Обход DPI, Roblox, DNS, hosts, диагностика и автообновление — бесплатно. Расширенные функции (свой сервер и xray-туннель, Telegram через туннель, Spotify в Discord и блокировка рекламы Spotify, серверы из панели) открываются по коду активации в секретной панели. Коды в основном платные — так оплачиваются серверы, поддержка и развитие проекта; друзьям автор выдаёт коды бесплатно. Напишите в Telegram [@trofimchevv](https://t.me/trofimchevv).
+Обход DPI, Roblox, редактор hosts, диагностика и автообновление — бесплатно. Расширенные функции Premium (свой сервер и xray-туннель, Telegram через туннель, Spotify в Discord и блокировка рекламы Spotify, сервисы, DNS, режим приложений, менеджер сайтов, серверы из панели) открываются по коду активации. Коды в основном платные — так оплачиваются серверы, поддержка и развитие проекта. Напишите в Telegram [@trofimchevv](https://t.me/trofimchevv).
 
 **Zapret безопасен? Это вирус?**
-Zapret V2 — открытая панель на PowerShell/WinForms для Windows, которая управляет службой обхода DPI `zapret` (winws2/WinDivert). Серверная часть обновлений проверяет подписи и лимиты запросов, панель не доверяет клиентским данным. Антивирус иногда ругается на WinDivert/winws — это стандартный компонент обхода DPI.
+Zapret V2 — открытая панель на PowerShell/WinForms для Windows, которая управляет службой обхода DPI `zapret` (winws2/WinDivert). Антивирус иногда ругается на WinDivert/winws — это стандартный компонент обхода DPI.
 
 ## По-английски / English summary
 
-**Zapret V2** is a DPI bypass GUI control panel for Zapret on Windows 10 and Windows 11. It helps with Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, TikTok and other services blocked or throttled by DPI. Core DPI bypass is free. Advanced features are unlocked with an activation code (codes are mostly paid, free for friends): own xray server and tunnel (VLESS/VMess/Trojan/Hysteria), Telegram routing, panel servers, Spotify Discord activity and Spotify ads blocking. Also included: Roblox CDN fix, DNS manager, hosts editor, diagnostics and auto-update.
+**Zapret V2** is a DPI bypass GUI control panel for Zapret on Windows 10 and Windows 11. It helps with Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, TikTok and other services blocked or throttled by DPI. Core DPI bypass is free. Advanced Premium features are unlocked with an activation code (codes are mostly paid, contact Telegram [@trofimchevv](https://t.me/trofimchevv)): own xray server and tunnel (VLESS/VMess/Trojan/Hysteria), Telegram routing, panel servers, Spotify Discord activity and Spotify ads blocking, services, DNS, app mode and site manager. Also included: Roblox CDN fix, hosts editor, diagnostics and auto-update.
 
 ## Ссылки
 
