@@ -38,6 +38,10 @@ p,li{color:#c3cad6}
 .card b{color:#fff}
 code{background:#1a1f2b;padding:2px 6px;border-radius:6px;color:#d6def0;font-size:90%}
 pre{background:#0a0c10;border:1px solid #1e2430;border-radius:10px;padding:12px;overflow:auto}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
+.shots figure{margin:0;background:#151922;border:1px solid #232a38;border-radius:14px;padding:10px}
+.shots img{width:100%;height:auto;display:block;border-radius:10px}
+.shots figcaption{font-size:13px;color:#8e98a8;margin-top:8px;text-align:center}
 footer{margin-top:36px;padding:22px 0 34px;border-top:1px solid #232733;color:#7c8696;font-size:14px}
 details{background:#151922;border:1px solid #232a38;border-radius:10px;padding:10px 14px;margin:8px 0}
 summary{cursor:pointer;font-weight:600;color:#e8ebf0}
@@ -101,12 +105,24 @@ ol,ul{padding-left:22px}
 <details><summary>Почему при обновлении не появляется ярлык Zapret?</summary><p>Обновление не создаёт новых ярлыков и не закрепляет панель задач. Ярлык на рабочем столе создаётся только если отметить галочку в окне обновления.</p></details>
 <details><summary>Где скачать последнюю версию Zapret?</summary><p>Всегда на странице релизов: <a href="https://github.com/trofimchevv/zapret/releases">github.com/trofimchevv/zapret/releases</a> — файл <code>Zapret-Setup.exe</code> и манифест <code>update.json</code>.</p></details>
 
+<h2 id="screenshots">Скриншоты интерфейса</h2>
+<p>Актуальные окна Zapret V2 (версия 2.1.19): главное окно, свой сервер с Spotify, центр управления, инструменты, автоподбор стратегии, сеть/DNS/QUIC и живой лог.</p>
+<div class="shots">
+<figure><img src="screenshots/main.png" alt="Главное окно Zapret V2" loading="lazy"><figcaption>Главное окно: обход, стратегия, проверка соединения</figcaption></figure>
+<figure><img src="screenshots/server.png" alt="Окно «Свой сервер» и Spotify" loading="lazy"><figcaption>«Свой сервер»: туннель, сервисы, Spotify в Discord и блокировка рекламы</figcaption></figure>
+<figure><img src="screenshots/service.png" alt="Центр управления Zapret" loading="lazy"><figcaption>Центр управления: IPSet, игровой фильтр, диагностика, обслуживание</figcaption></figure>
+<figure><img src="screenshots/tools.png" alt="Окно «Инструменты»" loading="lazy"><figcaption>Инструменты: автоподбор, проверка сайта, DNS/DoH, бэкап, конфликты, живой лог</figcaption></figure>
+<figure><img src="screenshots/autobest.png" alt="Автоподбор стратегии" loading="lazy"><figcaption>Автоподбор стратегии с проверкой YouTube, Discord, Telegram и Roblox</figcaption></figure>
+<figure><img src="screenshots/network.png" alt="Сеть: DNS, DoH, IPv6, QUIC" loading="lazy"><figcaption>Сеть: DoH, IPv6, блокировка QUIC/HTTP3 и проверка утечек</figcaption></figure>
+<figure><img src="screenshots/livelog.png" alt="Живой лог Zapret" loading="lazy"><figcaption>Живой лог с фильтрами и ротацией</figcaption></figure>
+</div>
+
 <h2>English</h2>
 <p><b>Zapret V2</b> is a DPI bypass GUI control panel for Windows 10 and Windows 11 (Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT). Core DPI bypass is free; advanced features (own xray server and tunnel, Telegram routing, Roblox via server (models, skins and textures through the tunnel), Spotify Discord activity, Spotify ads blocking, services, DNS, app mode, site manager, panel servers) unlock with a Premium activation code — codes are mostly paid (Telegram <a href="https://t.me/trofimchevv">@trofimchevv</a>). Also included: Roblox CDN fix, hosts editor, diagnostics and auto-update. <a href="https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe">Download Zapret-Setup.exe</a>.</p>
 </main>
 <footer><div class="wrap">Zapret V2 · автор trofimchevv · <a href="https://github.com/trofimchevv/zapret">GitHub</a> · <a href="https://github.com/trofimchevv/zapret/releases">Releases</a> · <a href="https://github.com/trofimchevv/zapret/issues">Issues</a></div></footer>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zapret V2","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","description":"Бесплатная панель обхода DPI для Windows 10/11: Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, свой сервер xray.","url":"https://trofimchevv.github.io/zapret/","downloadUrl":"https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe","softwareVersion":"2.1.18","author":{"@type":"Person","name":"trofimchevv","url":"https://github.com/trofimchevv"},"offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"},"keywords":"Zapret, Zapret V2, DPI bypass, обход DPI, Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Windows 10, Windows 11"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zapret V2","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","description":"Бесплатная панель обхода DPI для Windows 10/11: Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, свой сервер xray.","url":"https://trofimchevv.github.io/zapret/","downloadUrl":"https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe","softwareVersion":"2.1.19","author":{"@type":"Person","name":"trofimchevv","url":"https://github.com/trofimchevv"},"offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"},"keywords":"Zapret, Zapret V2, DPI bypass, обход DPI, Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Windows 10, Windows 11"}
 </script>
 </body>
 </html>
