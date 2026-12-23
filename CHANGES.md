@@ -1,5 +1,13 @@
 # Изменения Zapret V2
 
+## 2.1.19
+
+- **Spotify в Discord**: keepalive теперь проверяет open.spotify.com, api.spotify.com, i.scdn.co, spclient/partner/CDN через `curl` с явным текущим системным прокси (туннелем). Раньше .NET-прокси кэшировался при старте keepalive до включения туннеля, и проверка Spotify навсегда оставалась `false`. В `zapret-keepalive.json` пишется подробный статус по каждому домену.
+- **Автовосстановление статуса Spotify**: если Spotify автозапустился раньше Discord (типичная ситуация при входе в Windows) и сейчас ничего не играет, keepalive один раз тихо перезапускает Spotify в свёрнутом виде — после этого Rich Presence подключается и карточка «Слушает Spotify» появляется при воспроизведении.
+- **Реклама Spotify**: список блокировки расширен с 17 до 38 доменов в hosts и в xray-правиле `block`: `video-cf.spotifycdn.com`, `video-ak*.spotify.com`/`video-ak*.akamaized.net` (видео-реклама), `sponsored-recommendations.spotify.com` (баннеры), `ads-ui.spotify.com`, `admocker.spotify.com`, `pixel.spotify.com`, расширенные рекламные сети Google/партнёров. Hosts автоматически обновляются при запуске (маркер v2), туннель перечитывает правила.
+- На сайт (`docs/index.html`) и в GitHub добавлена галерея скриншотов интерфейса (`docs/screenshots/`): главное окно, «Свой сервер», центр управления, инструменты, автоподбор, сеть/DNS/QUIC, живой лог.
+- Подсказка при включении «Spotify в Discord» дополнена: если карточки нет — перезапустить Spotify после запуска Discord.
+
 ## 2.1.18
 
 - **Автоподбор стратегии**: перебор стратегий с реальной проверкой YouTube, Discord, Telegram и Roblox, плавным прогрессом и выбором лучшей; запасная стратегия сохраняется для автопереключения. Рядом с `general (SIMPLE FAKE)` — пометка «рекомендуется».
