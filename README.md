@@ -22,7 +22,7 @@
 - **Проверка соединения** — Discord, YouTube, Google, Discord Media, Keepalive: пинг, доступность сайтов, диагностика сети.
 - **Разблокировка сервисов по отдельности** — Instagram, Facebook, WhatsApp, TikTok, **Spotify**, **ChatGPT**, **Telegram** (включая `t.me`, веб-версию и клиент на ПК).
 - **Telegram через туннель** — маршрутизация доменов Telegram, клиента на ПК и подсетей дата-центров через собственный сервер.
-- **Spotify в Discord** — список серверов и Spotify в Discord, блокировка рекламы и трекеров Spotify.
+- **Spotify в Discord** — проверка доменов Spotify через туннель/прокси и автоперезапуск Spotify, если он автозапустился раньше Discord (чтобы карточка «Listening to Spotify» появлялась). Блокировка рекламы Spotify: 38 доменов (видео-реклама, баннеры, трекеры) в hosts и в правиле block туннеля.
 - **Roblox** — отдельный обход DPI для Roblox и его CDN (модели, скины, картинки), чтобы Roblox не зависал на загрузке. Через свой сервер (Premium) модели, скины и текстуры можно пустить через туннель — переключатель «Roblox через сервер» в окне «СЕРВЕР».
 - **Менеджер сайтов** — добавление своих доменов в обход DPI.
 - **Инструменты (окно «СЕРВИС»)** — автоподбор стратегии с реальной проверкой YouTube, Discord, Telegram и Roblox (запасная стратегия для автопереключения при сбоях), аварийный рубильник «Вернуть интернет», проверка сайта по этапам, DoH/DoT и проверка утечек DNS, отключение IPv6, блокировка QUIC/HTTP3, профили сети с автопереключением, бэкап/восстановление и починка файлов, поиск конфликтов, живой лог, обмен конфигом кодом без секретов, мастер первого запуска и portable-копия.
@@ -75,7 +75,7 @@ Zapret V2 добавляет CDN Roblox в обход DPI отдельным с�
 Включите сервис **Telegram** в окне «СЕРВЕР» (блок «Разблокировка») и добавьте свой сервер там же — домены Telegram, клиент и подсети пойдут через туннель.
 
 **Spotify: реклама и карточка «Listening to Spotify» в Discord**
-В окне «СЕРВЕР» есть кнопки «Spotify в Discord» и «Реклама Spotify: блок». Для карточки в Discord включите демонстрацию активности в Discord и активность прослушивания в Spotify.
+В окне «СЕРВЕР» есть кнопки «Spotify в Discord» и «Реклама Spotify: блок». Блокировка рекламы действует и напрямую (hosts), и через туннель xray (38 доменов: видео-креативы video-cf.spotifycdn.com и video-ak*, баннеры sponsored-recommendations.spotify.com, трекеры и рекламные сети). Для карточки «Listening to Spotify» включите «Демонстрацию текущей активности» в Discord и активность прослушивания в Spotify; если карточка не появилась — перезапустите Spotify уже после запуска Discord (панель делает это автоматически, если Spotify запущен раньше Discord и ничего не играет).
 
 **Почему при обновлении больше не появляется ярлык Zapret?**
 Новые версии не создают ярлыки и не закрепляют панель задач при обновлении. Если ярлык нужен — отметьте галочку «Создать ярлык Zapret на рабочем столе» в окне обновления.
@@ -87,6 +87,21 @@ Zapret V2 добавляет CDN Roblox в обход DPI отдельным с�
 Zapret V2 — открытая панель на PowerShell/WinForms для Windows, которая управляет службой обхода DPI `zapret` (winws2/WinDivert). Антивирус иногда ругается на WinDivert/winws — это стандартный компонент обхода DPI.
 
 ## По-английски / English summary
+
+## Скриншоты интерфейса
+
+| Главное окно | Свой сервер и Spotify |
+|---|---|
+| ![Главное окно](docs/screenshots/main.png) | ![Свой сервер](docs/screenshots/server.png) |
+| **Центр управления** | **Инструменты** |
+| ![Центр управления](docs/screenshots/service.png) | ![Инструменты](docs/screenshots/tools.png) |
+| **Автоподбор стратегии** | **Сеть: DNS, DoH, IPv6, QUIC** |
+| ![Автоподбор](docs/screenshots/autobest.png) | ![Сеть](docs/screenshots/network.png) |
+
+**Живой лог:**
+
+![Живой лог](docs/screenshots/livelog.png)
+
 
 **Zapret V2** is a DPI bypass GUI control panel for Zapret on Windows 10 and Windows 11. It helps with Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, TikTok and other services blocked or throttled by DPI. Core DPI bypass is free. Advanced Premium features are unlocked with an activation code (codes are mostly paid, contact Telegram [@trofimchevv](https://t.me/trofimchevv)): own xray server and tunnel (VLESS/VMess/Trojan/Hysteria), Telegram routing, Roblox via server (models, skins and textures through the tunnel), panel servers, Spotify Discord activity and Spotify ads blocking, services, DNS, app mode and site manager. Also included: Roblox CDN fix, hosts editor, diagnostics and auto-update.
 
