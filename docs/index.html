@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zapret V2 — скачать для Windows 10/11 | Обход DPI для Discord, YouTube, Roblox, Telegram, Spotify</title>
-<meta name="description" content="Zapret V2 — панель обхода DPI для Windows 10 и Windows 11. Скачать Zapret-Setup.exe: Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, TikTok. Базовый обход бесплатно, премиум-функции по коду активации. Свой сервер (xray), автообновление, тёмный интерфейс.">
+<meta name="description" content="Zapret V2 — панель обхода DPI для Windows 10 и Windows 11. Скачать Zapret-Setup.exe: Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, TikTok. Базовый обход бесплатно, премиум-функции по коду активации. Свой сервер (xray), автообновление, тёмный интерфейс. Какие данные уходят на сервер и почему антивирусы дают ложные срабатывания.">
 <meta name="keywords" content="Zapret, Zapret V2, Zapret скачать, обход DPI, DPI bypass, Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Windows 10, Windows 11, winws2, WinDivert, xray, туннель, trofimchevv">
 <meta name="author" content="trofimchevv">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://trofimchevv.github.io/zapret/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zapret V2 — обход DPI для Windows 10 и Windows 11">
-<meta property="og:description" content="Скачать Zapret V2: Discord, YouTube, Roblox, Telegram, Spotify и ChatGPT без блокировок DPI. Свой сервер, автообновление, тёмная панель.">
+<meta property="og:description" content="Скачать Zapret V2: Discord, YouTube, Roblox, Telegram, Spotify и ChatGPT без блокировок DPI. Свой сервер, автообновление, тёмная панель. Что собирает программа и почему антивирусы ругаются.">
 <meta property="og:url" content="https://trofimchevv.github.io/zapret/">
 <meta property="og:site_name" content="Zapret V2">
 <meta name="twitter:card" content="summary">
@@ -105,6 +105,34 @@ ol,ul{padding-left:22px}
 <details><summary>Почему при обновлении не появляется ярлык Zapret?</summary><p>Обновление не создаёт новых ярлыков и не закрепляет панель задач. Ярлык на рабочем столе создаётся только если отметить галочку в окне обновления.</p></details>
 <details><summary>Где скачать последнюю версию Zapret?</summary><p>Всегда на странице релизов: <a href="https://github.com/trofimchevv/zapret/releases">github.com/trofimchevv/zapret/releases</a> — файл <code>Zapret-Setup.exe</code> и манифест <code>update.json</code>.</p></details>
 
+<details><summary>Какие данные собирает Zapret V2?</summary><p>Локально хранятся только настройки и логи. На сервер лицензий для Premium уходят HWID (SHA-256-хэш оборудования), имя ПК, имя профиля Windows, версия программы, IP и определённые по нему страна/город. Отчёты об ошибках отправляются только по согласию (или при ошибке тихого принудительного обновления) и содержат диагностику без паролей и ссылок подписки. Подробно — в разделе <a href="#privacy">«Что собирает Zapret V2»</a>.</p></details>
+<details><summary>Почему антивирус ругается на Zapret?</summary><p>Из-за WinDivert/winws2 (перехват и изменение сетевых пакетов), установщика-самораспаковщика, служб/задач, изменения hosts и прокси, а также отсутствия платной подписи кода. Это ложные срабатывания. Подробно и что делать — в разделе <a href="#antivirus">«Почему антивирусы ругаются»</a>.</p></details>
+
+<h2 id="privacy">Что собирает Zapret V2 и какие данные уходят на сервер</h2>
+<p>Zapret V2 не следит за пользователем и не пересылает личные файлы. На сервер лицензий уходит только то, что нужно для привязки подписки, работы админ-панели и добровольных отчётов об ошибках.</p>
+<div class="grid">
+<div class="card"><b>Локально на вашем ПК</b><br>Настройки, выбранная стратегия, правила обхода, hosts, журналы, бэкапы и живые логи хранятся только в папке <code>D:\zapret</code> (или <code>C:\zapret</code>) и никуда не отправляются.</div>
+<div class="card"><b>Вход по коду или паролю (Premium)</b><br>HWID — это SHA-256-хэш от MachineGuid Windows, ID процессора и серийного номера системного диска (сами значения не передаются). На сервер уходят: HWID, имя компьютера, имя профиля Windows и версия программы. Сервер лицензий автоматически видит IP-адрес, определяет по нему страну и город и хранит время последнего входа. Это нужно для привязки подписки к устройству, списка устройств в админке и защиты от передачи кода третьим лицам.</div>
+<div class="card"><b>Подписка и туннель</b><br>При обновлении подписки программа запрашивает у сервера конфигурацию серверов. Трафик через собственный сервер (xray) проходит через него как обычно — содержимое сайтов, сообщений и история не сохраняются и не анализируются.</div>
+<div class="card"><b>Отчёты об ошибках</b><br>Отчёт отправляется по согласию (кнопка «Отправить отчёт») либо автоматически, если не удалось тихое принудительное обновление. В отчёте: имя ПК, версия, описание ошибки, последние строки журнала и расширенная диагностика — журналы Zapret и Roblox, службы/задачи/порты, список процессов и потребление памяти, DNS и сетевая конфигурация, ошибки журнала Windows за 24 часа, имя узла туннеля. Пароли и ссылки подписки вырезаются.</div>
+</div>
+<p><b>Чего Zapret V2 не делает:</b> не хранит пароли и ссылки подписки в открытом виде (сессия и токен — в защищённом хранилище Windows DPAPI), не собирает историю браузера, личные файлы, переписку и нажатия клавиш, не делает скриншоты, не устанавливает майнеры и не передаёт данные третьим лицам. Вопросы и удаление данных — Telegram <a href="https://t.me/trofimchevv">@trofimchevv</a>.</p>
+
+<h2 id="antivirus">Почему антивирусы ругаются (ложные срабатывания)</h2>
+<p>У Zapret V2 нет платной цифровой подписи кода, а его механизм похож на инструменты взлома, поэтому антивирусы и SmartScreen иногда предупреждают. Это ложные срабатывания, а не вирус.</p>
+<ul>
+<li><b>WinDivert и winws2</b> — драйвер и утилита перехватывают и видоизменяют сетевые пакеты, чтобы обходить DPI. Эвристики антивирусов часто помечают такие драйверы как HackTool, RiskWare/PUA или WinDivert.</li>
+<li><b>Установщик-самораспаковщик</b> — один exe распаковывает файлы, запускает PowerShell-скрипты, создаёт службу Windows и задания планировщика, меняет hosts и системный прокси. Это типичное поведение установщика, но поведенческие анализаторы могут на него реагировать.</li>
+<li><b>Тихие фоновые процессы и автообновление</b> — watchdog, keepalive и установка обновлений без окон выглядят для антивируса подозрительно (скрытый PowerShell, скачивание и запуск exe).</li>
+<li><b>Изменение hosts и прокси</b> — программы часто помечают как «меняющие настройки интернета», особенно после включения туннеля.</li>
+<li><b>Малоизвестный файл</b> — новая версия редко встречается в облачных базах репутации, поэтому возможны детекты вроде Trojan.Generic, Wacatac или Bearfoos.</li>
+</ul>
+<div class="grid">
+<div class="card"><b>Что делать при предупреждении</b><br>Скачивайте только с <a href="https://github.com/trofimchevv/zapret/releases">официальной страницы релизов</a> и сверяйте SHA-256 с <code>update.json</code> или описанием релиза. В SmartScreen нажмите «Подробнее» → «Выполнить всё равно».</div>
+<div class="card"><b>Исключения в антивирусе</b><br>Добавьте в исключения папку <code>D:\zapret</code> (или <code>C:\zapret</code>) и файл установщика, если антивирус удалил <code>winws2.exe</code>, <code>WinDivert64.sys</code> или <code>Zapret-Setup.exe</code>. Не отключайте антивирус целиком.</div>
+<div class="card"><b>Проверка</b><br>Исходный код и скрипты открыты на <a href="https://github.com/trofimchevv/zapret">GitHub</a>, а состав отчёта об ошибке показан в окне подтверждения перед отправкой. Ложное срабатывание можно отправить вендору антивируса через форму «Report a false positive».</div>
+</div>
+
 <h2 id="screenshots">Скриншоты интерфейса</h2>
 <p>Актуальные окна Zapret V2 (версия 2.1.19): главное окно, свой сервер с Spotify, центр управления, инструменты, автоподбор стратегии, сеть/DNS/QUIC и живой лог.</p>
 <div class="shots">
@@ -119,6 +147,7 @@ ol,ul{padding-left:22px}
 
 <h2>English</h2>
 <p><b>Zapret V2</b> is a DPI bypass GUI control panel for Windows 10 and Windows 11 (Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT). Core DPI bypass is free; advanced features (own xray server and tunnel, Telegram routing, Roblox via server (models, skins and textures through the tunnel), Spotify Discord activity, Spotify ads blocking, services, DNS, app mode, site manager, panel servers) unlock with a Premium activation code — codes are mostly paid (Telegram <a href="https://t.me/trofimchevv">@trofimchevv</a>). Also included: Roblox CDN fix, hosts editor, diagnostics and auto-update. <a href="https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe">Download Zapret-Setup.exe</a>.</p>
+<p><b>Privacy &amp; antivirus:</b> locally only settings and logs are stored. For Premium the license server receives a SHA-256 HWID hash, PC name, Windows profile, app version, IP and Cloudflare-derived country/city; error reports are sent with consent and exclude passwords and subscription links. Antivirus tools may flag WinDivert/winws2, the self-extracting installer, service/task creation, hosts/proxy changes or an unsigned fresh build — these are false positives; download only from GitHub Releases and verify SHA-256.</p>
 </main>
 <footer><div class="wrap">Zapret V2 · автор trofimchevv · <a href="https://github.com/trofimchevv/zapret">GitHub</a> · <a href="https://github.com/trofimchevv/zapret/releases">Releases</a> · <a href="https://github.com/trofimchevv/zapret/issues">Issues</a></div></footer>
 <script type="application/ld+json">
