@@ -64,6 +64,8 @@
 
 ## Установка и обновление
 
+- **Список изменений:** [CHANGES.md](https://github.com/trofimchevv/zapret/blob/main/CHANGES.md).
+
 - Установщик: `Zapret-Setup.exe` (тихая установка/обновление в `D:\zapret` или `C:\zapret`).
 - Манифест автообновления: [update.json](https://github.com/trofimchevv/zapret/releases/latest/download/update.json).
 - Панель проверяет обновления при запуске и периодически в фоне; установка идёт без консольных окон.
