@@ -17,7 +17,7 @@
 
 > **Требования:** Windows 10 (x64) или Windows 11, PowerShell 5.1 (встроен в Windows), права администратора для установки службы.
 
-## Zapret VPN для Android (ТОЛЬКО ДЛЯ PREMIUM)
+## Zapret VPN для Android (ТОЛЬКО ДЛЯ PREMIUM + POCO)
 
 👉 **APK:** [ZapretVPN.apk (последний релиз)](https://github.com/trofimchevv/zapret/releases/latest/download/ZapretVPN.apk)
 
