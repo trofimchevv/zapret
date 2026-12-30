@@ -1,6 +1,8 @@
-# Zapret V2 — обход DPI для Windows 10 и Windows 11
+# Zapret V2 от trofimchevv
 
-**Zapret V2** by [trofimchevv](https://github.com/trofimchevv) — панель управления обходом DPI (Deep Packet Inspection) для Windows 10 и Windows 11. Помогает, когда Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, Instagram, Facebook, WhatsApp или TikTok не открываются, тормозят или работают частично на российских провайдерах. Базовый обход DPI бесплатный; расширенные функции открываются по коду активации (коды в основном платные).
+**Zapret V2** от [trofimchevv](https://github.com/trofimchevv) — панель управления обходом DPI для Windows 10 и Windows 11 с диагностикой сети и выбором стратегии. **Zapret VPN** — отдельный клиент для Android 7.0 и новее с выбором сервера и входом по коду или паролю. Базовый обход DPI в Windows бесплатный. Коды активации для расширенных функций в основном платные.
+
+[Официальный релиз Zapret на GitHub](https://github.com/trofimchevv/zapret/releases/latest) содержит установщик для Windows (`Zapret-Setup.exe`) и APK для Android (`ZapretVPN.apk`).
 
 [![Скачать Zapret-Setup.exe](https://img.shields.io/badge/Скачать-Zapret--Setup.exe-2ea44f?style=for-the-badge&logo=windows)](https://github.com/trofimchevv/zapret/releases/latest/download/Zapret-Setup.exe)
 [![Последний релиз](https://img.shields.io/github/v/release/trofimchevv/zapret?style=for-the-badge&label=Версия)](https://github.com/trofimchevv/zapret/releases/latest)
@@ -148,5 +150,3 @@ Zapret V2 — открытая панель на PowerShell/WinForms для Wind
 - [Страница проекта (GitHub Pages)](https://trofimchevv.github.io/zapret/)
 - [Сообщить об ошибке](https://github.com/trofimchevv/zapret/issues)
 - Автор: trofimchevv
-
-**Ключевые слова:** Zapret, Zapret V2, обход DPI, DPI bypass, Zapret скачать, Zapret для Windows 10, Zapret для Windows 11, Discord, YouTube, Roblox, Telegram, Spotify, ChatGPT, обход блокировок, winws2, WinDivert, xray, туннель, свой сервер, Россия, провайдер.
